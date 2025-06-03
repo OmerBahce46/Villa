@@ -1,0 +1,39 @@
+﻿@model List<ResultProductDto>
+
+<div class="properties section" id="properties">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 offset-lg-4">
+                <div class="section-heading text-center">
+                    <h6>| Our Properties</h6>
+                    <h2>We offer the best properties you will like.</h2>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            @foreach (var item in Model)
+            {
+                <div class="col-lg-4 col-md-6">
+                    <div class="item">
+                        <a href="property-details.html"><img src="@item.ImageUrl" alt=""></a>
+                        <span class="category">@item.Category</span>
+                        <h6>@item.Price ₺</h6>
+                        <h4><a href="property-details.html">@item.Title</a></h4>
+                        <ul>
+                            <li>Number of Bedroom: <span>@item.BedroomCount</span></li>
+                            <li>Number of Bathrooms: <span>@item.BathroomCount</span></li>
+                            <li>Square meter: <span>@item.Area m2</span></li>
+                            <li>Floor Location: <span>@item.Floor</span></li>
+                            <li>Has of Park Areas: <span>@item.ParkingCount adet</span></li>
+                        </ul>
+                        <div class="main-button">
+                            <a href="#">Plan a Visit</a>
+                        </div>
+                    </div>
+                </div>
+            }
+            
+            
+        </div>
+    </div>
+</div>
